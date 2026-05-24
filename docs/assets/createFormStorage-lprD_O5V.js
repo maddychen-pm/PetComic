@@ -1,0 +1,1 @@
+var e=`petcomic_create_form`;function t(t){sessionStorage.setItem(e,JSON.stringify(t))}function n(){let t=sessionStorage.getItem(e);if(!t)return null;try{return JSON.parse(t)}catch{return null}}export{t as n,n as t};

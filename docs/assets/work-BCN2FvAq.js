@@ -1,0 +1,1 @@
+import"./api-DpL-hh6P.js";import{n as e,r as t,t as n}from"./works-D853FChs.js";var r={async getWorks(e){return t(e)},async getWork(t){return e(t)},async downloadWork(e){return n(e)}};export{r as t};

@@ -1,0 +1,1 @@
+var e={cat:`猫`,dog:`狗`,other:`其他`},t={"pet-uuid-001":`橘猫`,"pet-uuid-002":`柯基`,"pet-uuid-003":`银渐层`};export{e as n,t};

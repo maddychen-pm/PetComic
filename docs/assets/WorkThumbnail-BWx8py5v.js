@@ -1,0 +1,1 @@
+import{_ as e,d as t,m as n,p as r}from"./index-DBomz6RM.js";import{i}from"./work-CErDLghC.js";var a={class:`h-28 overflow-hidden bg-[#FFF7ED]`},o=n({__name:`WorkThumbnail`,props:{comicId:{}},setup(n){return(o,s)=>(e(),t(`div`,a,[r(i,{"comic-id":n.comicId,variant:`mini`},null,8,[`comic-id`])]))}});export{o as t};
